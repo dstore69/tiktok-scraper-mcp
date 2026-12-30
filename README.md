@@ -1,5 +1,7 @@
 # TikTok Scraper MCP Server
 
+[![TikTok Scraper MCP server](https://glama.ai/mcp/servers/dstore69/tiktok-scraper-mcp/badges/score.svg)](https://glama.ai/mcp/servers/dstore69/tiktok-scraper-mcp)
+
 Zero-dependency **Model Context Protocol (MCP)** server that lets AI agents (Claude Desktop, Cursor, Windsurf, custom agents) pull public **TikTok** data as clean JSON:
 
 - **User profiles & posts** — profile stats and recent videos by username or secUid
