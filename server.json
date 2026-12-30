@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dstore69/tiktok-scraper-mcp",
+  "description": "TikTok public data as JSON: user profiles and posts, video comments, feed, hashtag and music, search",
+  "version": "0.1.0",
+  "websiteUrl": "https://www.d-store.org/",
+  "repository": {
+    "url": "https://github.com/dstore69/tiktok-scraper-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@dstore69/tiktok-scraper-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "RAPIDAPI_KEY",
+          "description": "RapidAPI key for the TikTok Scraper API",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "RAPIDAPI_HOST",
+          "description": "RapidAPI host (optional; defaults to the TikTok Scraper API host)",
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}
