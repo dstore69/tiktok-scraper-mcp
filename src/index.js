@@ -2,7 +2,7 @@
 import { createInterface } from 'node:readline';
 
 const DEFAULT_HOST = 'tiktok-scraper49.p.rapidapi.com';
-const SERVER_INFO = { name: 'tiktok-scraper-mcp', version: '0.1.0' };
+const SERVER_INFO = { name: 'tiktok-scraper-mcp', version: '0.1.1' };
 const PROTOCOL_VERSION = '2024-11-05';
 
 export const TOOLS = [
