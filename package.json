@@ -4,8 +4,8 @@
   "publishConfig": {
     "access": "public"
   },
-  "version": "0.1.1",
-  "description": "MCP server for TikTok public data: user profiles and posts, video detail and comments, For You feed, hashtag and music data, and search suggestions.",
+  "version": "0.1.2",
+  "description": "MCP server for TikTok public data: user profiles and posts, video detail and comments, For You feed, hashtag and music data, keyword search for videos, users and hashtags, and search suggestions.",
   "type": "module",
   "bin": {
     "tiktok-scraper-mcp": "./src/index.js"
@@ -31,6 +31,7 @@
     "user-posts",
     "video-comments",
     "hashtag",
+    "tiktok-search",
     "rapidapi"
   ],
   "license": "MIT",

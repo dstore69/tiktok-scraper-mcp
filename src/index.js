@@ -2,7 +2,7 @@
 import { createInterface } from 'node:readline';
 
 const DEFAULT_HOST = 'tiktok-scraper49.p.rapidapi.com';
-const SERVER_INFO = { name: 'tiktok-scraper-mcp', version: '0.1.1' };
+const SERVER_INFO = { name: 'tiktok-scraper-mcp', version: '0.1.2' };
 const PROTOCOL_VERSION = '2024-11-05';
 
 export const TOOLS = [
@@ -127,6 +127,63 @@ export const TOOLS = [
       required: ['keyword'],
     },
     route: '/search/suggest',
+  },
+  {
+    name: 'search_videos',
+    description:
+      'Search TikTok videos by keyword. Each video has author, stats, music, and play and download URLs.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        keyword: { type: 'string', description: 'Search text, up to 100 characters.' },
+        count: { type: 'string', description: 'Number of results, 1 to 20 (default 10).' },
+        region: {
+          type: 'string',
+          description: 'Two-letter country code the results should lean towards (default US). A preference, not a filter.',
+        },
+        cursor: { type: 'string', description: 'Pagination cursor from a previous response.' },
+      },
+      required: ['keyword'],
+    },
+    route: '/search/videos',
+  },
+  {
+    name: 'search_users',
+    description:
+      'Search TikTok accounts by keyword: username, nickname, secUid, bio, verification, and follower, following, like and video counts.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        keyword: { type: 'string', description: 'Search text, up to 100 characters.' },
+        count: { type: 'string', description: 'Number of results, 1 to 20 (default 10).' },
+        region: {
+          type: 'string',
+          description: 'Two-letter country code the results should lean towards (default US). A preference, not a filter.',
+        },
+        cursor: { type: 'string', description: 'Pagination cursor from a previous response.' },
+      },
+      required: ['keyword'],
+    },
+    route: '/search/users',
+  },
+  {
+    name: 'search_hashtags',
+    description:
+      'Search TikTok hashtags by keyword, each with its id, name, description, video count and view count.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        keyword: { type: 'string', description: 'Search text, up to 100 characters.' },
+        count: { type: 'string', description: 'Number of results, 1 to 20 (default 10).' },
+        region: {
+          type: 'string',
+          description: 'Two-letter country code the results should lean towards (default US). A preference, not a filter.',
+        },
+        cursor: { type: 'string', description: 'Pagination cursor from a previous response.' },
+      },
+      required: ['keyword'],
+    },
+    route: '/search/hashtags',
   },
   {
     name: 'get_hashtag_info',
